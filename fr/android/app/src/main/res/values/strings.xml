@@ -21,4 +21,6 @@
   <!-- Obsolete-key demo: no longer referenced in code as of v3.2; should be
          flagged and removed by the obsolete-key handling flow. -->
   <string name="legacy_promo_2025">Soldes d’été 2025 - jusqu’à 50% de rabais</string>
+  <string name="parity_check_title">Vérification en direct de la parité du modèle</string>
+  <string name="parity_check_body">Cette phrase a été ajoutée pour vérifier la livraison en masse sur GitHub.</string>
 </resources>
