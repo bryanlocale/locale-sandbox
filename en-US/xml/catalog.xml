@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog locale="en-US">
+  <category id="menu">
+    <entry id="menu.home">Home</entry>
+    <entry id="menu.orders">My orders</entry>
+    <entry id="menu.settings">Settings</entry>
+  </category>
+  <category id="errors">
+    <entry id="errors.network">We could not reach the server. Check your connection and try again.</entry>
+    <entry id="errors.payment_declined">Your payment was declined.</entry>
+    <entry id="errors.session_expired">Your session has expired. <b>Sign in</b> to continue.</entry>
+  </category>
+  <category id="emails">
+    <entry id="emails.order_subject">Your order {orderNumber} is on its way</entry>
+    <entry id="emails.order_body"><![CDATA[<p>Hi {firstName},</p><p>Your parcel left our warehouse today.</p>]]></entry>
+  </category>
+</catalog>
