@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<page>
+  <hero>
+    <title>Summer collection</title>
+    <subtitle>Light fabrics for long days</subtitle>
+    <button>Shop now</button>
+  </hero>
+  <features>
+    <feature>
+      <title>Free delivery</title>
+      <text>On every order over 50 euros.</text>
+    </feature>
+    <feature>
+      <title>Easy returns</title>
+      <text>Send it back within 30 days, no questions asked.</text>
+    </feature>
+  </features>
+  <footer>
+    <legal>All prices include VAT.</legal>
+  </footer>
+</page>
