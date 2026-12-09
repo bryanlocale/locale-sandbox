@@ -1,0 +1,11 @@
+{
+  "common_save": {
+    "defaultMessage": "Enregistrer"
+  },
+  "common_cancel": {
+    "defaultMessage": "Annuler"
+  },
+  "common_close": {
+    "defaultMessage": "Fermer"
+  }
+}
