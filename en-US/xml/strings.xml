@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Common actions -->
+    <string name="common_save">Save</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_close">Close</string>
+
+    <!-- Home screen -->
+    <string name="home_title">Welcome back</string>
+    <string name="home_search_hint">Search products, colors, sizes…</string>
+    <string name="home_greeting">Hello, %1$s!</string>
+
+    <!-- Checkout -->
+    <string name="checkout_pay_now">Pay now</string>
+    <string name="checkout_terms"><![CDATA[By paying you accept our <a href="https://example.com/terms">terms</a>.]]></string>
+    <string name="checkout_tax_note">Prices include VAT &amp; shipping</string>
+    <plurals name="checkout_items_count">
+        <item quantity="one">%d item in your bag</item>
+        <item quantity="other">%d items in your bag</item>
+    </plurals>
+
+    <!-- Product page -->
+    <string name="pdp_add_to_cart">Add to bag</string>
+    <string-array name="pdp_sizes">
+        <item>Small</item>
+        <item>Medium</item>
+        <item>Large</item>
+    </string-array>
+
+    <string name="app_build_id" translatable="false">sandbox-001</string>
+</resources>
