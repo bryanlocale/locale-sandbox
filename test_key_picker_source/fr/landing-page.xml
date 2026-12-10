@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<page>
+  <hero>
+    <title>Collection d’été</title>
+  </hero>
+  <features>
+    <feature>
+      <title>Free delivery</title>
+      <text>On every order over 50 euros.</text>
+    </feature>
+    <feature>
+      <title>Easy returns</title>
+      <text>Renvoyez-le dans les 30 jours, aucune question posée.</text>
+    </feature>
+  </features>
+</page>
