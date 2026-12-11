@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App strings (FR) -->
+<resources>
+	<string name="app_name">Kiwi Démo</string>
+	<string name="unchanged">Laisse-moi tranquille</string>
+	<string name="fr_only">Clé seulement en français</string>
+</resources>
