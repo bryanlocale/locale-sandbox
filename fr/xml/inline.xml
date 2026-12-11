@@ -2,8 +2,9 @@
 <!-- App strings (FR) -->
 <resources>
 	<string name="app_name">Démo Kiwi</string>
-	<string name="rich">Cliquez <b>ici</b> maintenant</string>
-	<string name="later">Appuyez sur <b>Démarrer</b> pour commencer</string>
-	<string name="note">Remarque : lisez ceci.</string>
+	<string name="rich">Appuyez sur <b>là</b> maintenant</string>
+	<string name="later">Appuyez sur <b>Démarrer</b> pour continuer</string>
+	<string name="note"><strong>Note : </strong>Lisez ceci.</string>
 	<string name="unchanged">Laisse-moi tranquille</string>
+	<string name="link">Cliquez sur<a href="https://example.test"> ici</a> à ouvrir</string>
 </resources>
