@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App strings (FR) -->
+<resources>
+	<string name="app_name">Démo Kiwi</string>
+	<string name="rich">Cliquez <b>ici</b> maintenant</string>
+	<string name="later">Appuyez sur <b>Démarrer</b> pour commencer</string>
+	<string name="note">Remarque : lisez ceci.</string>
+	<string name="unchanged">Laisse-moi tranquille</string>
+</resources>
