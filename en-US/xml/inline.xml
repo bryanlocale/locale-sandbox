@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App strings -->
+<resources>
+    <string name="app_name">Kiwi Demo</string>
+    <string name="greeting">Hello &amp; welcome</string>
+    <string name="rich">Tap <b>here</b> to start</string>
+    <string name="spaced">Welcome, <b>%s</b>!</string>
+    <item name="cdata"><![CDATA[Use <color=orange><b>CRYSTALS</b></color> now!]]></item>
+    <string name="unchanged">Leave me alone</string>
+    <features>
+        <feature><text>Fast</text></feature>
+        <feature><text>Safe <i>and</i> sound</text></feature>
+    </features>
+</resources>
