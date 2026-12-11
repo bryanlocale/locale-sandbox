@@ -1,7 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- App strings (FR) -->
 <resources>
-	<string name="app_name">Kiwi Démo</string>
+	<string name="app_name">Démo Kiwi</string>
 	<string name="unchanged">Laisse-moi tranquille</string>
 	<string name="fr_only">Clé seulement en français</string>
+	<string name="greeting">Bonjour &amp; bienvenue</string>
+	<string name="rich">Appuyez sur <b>ici</b> pour commencer</string>
+	<string name="spaced">Bienvenue, <b>%s</b>!</string>
+	<item name="cdata"><![CDATA[Utilisez <color=orange> <b>CRYSTALS</b> </color> maintenant!]]></item>
+	<features>
+		<feature>
+			<text>Rapide</text>
+		</feature>
+		<feature>
+			<text>Sûr <i>et</i> son</text>
+		</feature>
+	</features>
 </resources>
