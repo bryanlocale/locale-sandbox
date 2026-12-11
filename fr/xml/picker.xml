@@ -4,4 +4,14 @@
 	<string name="app_name">Boutique Kiwi</string>
 	<string name="unchanged">Merci de vos achats</string>
 	<string name="fr_only">Seulement en français</string>
+	<string name="rich">Appuyez sur <b>ici</b> pour commencer</string>
+	<string name="note"><strong>Note : </strong>Les prix incluent les taxes.</string>
+	<string name="link">Lire notre<a href="https://example.test/terms"> termes</a> d’abord</string>
+	<item name="promo"><![CDATA[Obtenez <color=orange> <b>50%</b> </color> off!]]></item>
+	<features>
+		<feature></feature>
+		<feature>
+			<text>Payer <i>en toute sécurité</i> en ligne</text>
+		</feature>
+	</features>
 </resources>
