@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Kiwi Demo</string>
-    <string name="rich">Click <b>here</b> now</string>
-    <string name="later">Tap <b>Start</b> to begin</string>
-    <string name="note">Note: read this.</string>
+    <string name="rich">Tap <b>there</b> now</string>
+    <string name="later">Tap <b>Start</b> to continue</string>
+    <string name="note"><strong>Note: </strong>Read this.</string>
+    <string name="link">Click<a href="https://example.test"> here</a> to open</string>
     <string name="unchanged">Leave me alone</string>
 </resources>
