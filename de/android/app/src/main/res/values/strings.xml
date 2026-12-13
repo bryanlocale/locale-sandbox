@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+  <string name="parity_check_title">Vorlagenparitäts-Livecheck</string>
+  <string name="parity_check_body">Dieser Satz wurde hinzugefügt, um die Massenübermittlung auf GitHub zu überprüfen.</string>
+</resources>
