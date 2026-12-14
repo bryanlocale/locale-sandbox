@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<page>
+  <hero>
+    <title>Summer collection</title>
+    <subtitle>Tejidos ligeros para los días largos</subtitle>
+    <button>Shop now</button>
+  </hero>
+  <features>
+    <feature>
+      <title>Envío gratuito</title>
+      <text>En todos los pedidos de más de 50 euros.</text>
+    </feature>
+    <feature>
+      <title>Devoluciones fáciles</title>
+      <text>Send it back within 30 days, no questions asked.</text>
+    </feature>
+  </features>
+  <footer>
+    <legal>Todos los precios incluyen el IVA.</legal>
+  </footer>
+</page>
