@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<page>
+  <hero>
+    <title>Summer collection</title>
+    <subtitle>Des tissus légers pour les longues journées</subtitle>
+    <button>Shop now</button>
+  </hero>
+  <features>
+    <feature>
+      <title>Livraison gratuite</title>
+      <text>Pour toute commande de plus de 50 euros.</text>
+    </feature>
+    <feature>
+      <title>Retours faciles</title>
+      <text>Send it back within 30 days, no questions asked.</text>
+    </feature>
+  </features>
+  <footer>
+    <legal>Tous les prix incluent la TVA.</legal>
+  </footer>
+</page>
