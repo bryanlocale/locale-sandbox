@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <page>
   <hero>
-    <title>Summer collection</title>
+    <title>Collection d’été</title>
     <subtitle>Des tissus légers pour les longues journées</subtitle>
     <button>Shop now</button>
   </hero>
@@ -12,7 +12,7 @@
     </feature>
     <feature>
       <title>Retours faciles</title>
-      <text>Send it back within 30 days, no questions asked.</text>
+      <text>Renvoyez-le dans les 30 jours, aucune question posée.</text>
     </feature>
   </features>
   <footer>
