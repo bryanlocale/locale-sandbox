@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Store page -->
+<resources>
+    <string name="app_name">Kiwi Store</string>
+    <string name="rich">Tap <b>here</b> to start</string>
+    <string name="note"><strong>Note: </strong>Prices include tax.</string>
+    <string name="link">Read our<a href="https://example.test/terms"> terms</a> first</string>
+    <item name="promo"><![CDATA[Get <color=orange><b>50%</b></color> off!]]></item>
+    <string name="unchanged">Thanks for shopping</string>
+    <features>
+        <feature><title>Fast</title><text>Ships in a day</text></feature>
+        <feature><title>Safe</title><text>Pay <i>securely</i> online</text></feature>
+        <feature><title>Fair</title><text>Free returns</text></feature>
+    </features>
+</resources>
