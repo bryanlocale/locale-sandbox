@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Page boutique (FR) -->
+<resources>
+	<string name="app_name">Boutique Kiwi</string>
+	<string name="unchanged">Merci de vos achats</string>
+	<string name="fr_only">Seulement en français</string>
+</resources>
