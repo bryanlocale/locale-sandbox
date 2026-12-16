@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Store page -->
+<resources>
+    <string name="rich">Tap <b>aquí</b> para empezar</string>
+    <string name="note"><strong>Nota: </strong>Los precios incluyen impuestos.</string>
+    <string name="link">Lea nuestra<a href="https://example.test/terms"> términos</a> Primero</string>
+    <item name="promo"><![CDATA[¡Obtener <color=naranja> <b>50%</b> </color> de descuento!]]></item>
+    <features>
+        <feature/>
+        <feature>
+            <text>Pagar <i>de forma segura</i> en línea</text>
+        </feature>
+    </features>
+</resources>
