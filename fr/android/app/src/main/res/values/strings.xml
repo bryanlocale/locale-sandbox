@@ -22,7 +22,7 @@
          flagged and removed by the obsolete-key handling flow. -->
   <string name="legacy_promo_2025">Soldes d’été 2025 - jusqu’à 50% de rabais</string>
   <plurals name="reminder_count">
-    <item quantity="one">%1$d rappel</item>
-    <item quantity="other">%1$d rappels existants</item>
+    <item quantity="one">%1 $d rappel planifié</item>
+    <item quantity="other">%1 $d rappels</item>
   </plurals>
 </resources>
